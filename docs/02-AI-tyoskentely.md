@@ -6,7 +6,7 @@ Hyödynsimme projektissa ChatGPT:n ilmaista ja maksullista versiota. Käytimme t
 
 ## Alkuprompt
 
-Meillä on projekti missä valmentaja pystyy seuraamaan asiakkaan päivittäisiä askeleita, kalorin kulutusta ja unta asiakkaan oman Garmin älykellon avulla. Miten meidän kannattaisi aloittaa kun meillä on jo Garmin personal API key tiedossa.
+"Meillä on projekti missä valmentaja pystyy seuraamaan asiakkaan päivittäisiä askeleita, kalorin kulutusta ja unta asiakkaan oman Garmin älykellon avulla. Miten meidän kannattaisi aloittaa kun meillä on jo Garmin personal API key tiedossa."
 
 Tavoitteena oli toteuttaa valmentajalle verkkosovellus, joka hakee Garmin API -avaimen avulla asiakkaiden hyvinvointi- ja harjoittelutietoja ja esittää ne selkeässä käyttöliittymässä.
 
